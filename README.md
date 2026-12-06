@@ -26,7 +26,7 @@ Exercice 4 : Cône (`ex4Cone.cs`)
 ## Lancer le projet sur votre machine
 1. Cloner ce dépôt
 ```bash
-git clone <https://github.com/VEli0t/modelisation-geometrique-TD1>
+git clone <https://github.com/VEli0t/modelisation-geometrique-TP1>
 ```
 2. Ouvrir le projet via Unity Hub
 3. Ouvrir la scène principale dans le dossier `Assets\Scenes\SampleScene.unity`
